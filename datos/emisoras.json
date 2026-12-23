@@ -1,0 +1,210 @@
+{
+  "id": "block-emisoras",
+  "titulo": "Emisoras",
+  "enlaces": [
+    {
+      "tipo": "sitio",
+      "nombre": "MinTIC - Directorio oficial de emisoras de Colombia",
+      "url": "https://www.mintic.gov.co/portal/maparadio/842/w3-channel.html",
+      "descripcion": "Directorio oficial con emisoras comerciales, comunitarias y de interés público. Permite filtrar por departamento, municipio, frecuencia y nombre, además de descargar la base de datos completa."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "RTVC Sistema de Medios Públicos",
+      "url": "https://www.rtvc.gov.co",
+      "descripcion": "Entidad pública que opera Radio Nacional de Colombia, Radiónica y otras plataformas de comunicación pública."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Radio Nacional de Colombia",
+      "url": "https://www.radionacional.co",
+      "descripcion": "Emisora pública nacional de noticias, cultura, música y contenidos regionales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Radiónica",
+      "url": "https://www.radionica.rocks",
+      "descripcion": "Emisora pública enfocada en música alternativa, cultura, entretenimiento y nuevas tendencias."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Caracol Radio",
+      "url": "https://caracol.com.co",
+      "descripcion": "Cadena radial nacional con noticias, deportes, opinión y programación informativa."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Blu Radio",
+      "url": "https://www.bluradio.com",
+      "descripcion": "Emisora nacional de noticias, actualidad, entrevistas y análisis."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "W Radio Colombia",
+      "url": "https://www.wradio.com.co",
+      "descripcion": "Emisora informativa con noticias, entrevistas, opinión y actualidad nacional e internacional."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "RCN Radio",
+      "url": "https://www.rcnradio.com",
+      "descripcion": "Cadena radial colombiana con noticias, información, entretenimiento y programación regional."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "La FM",
+      "url": "https://www.lafm.com.co",
+      "descripcion": "Emisora de RCN enfocada en noticias, actualidad, entrevistas y análisis."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Antena 2",
+      "url": "https://www.antena2.com",
+      "descripcion": "Emisora especializada en deportes, fútbol, ciclismo y acontecimientos deportivos."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "La Mega",
+      "url": "https://www.lamega.com.co",
+      "descripcion": "Emisora juvenil de música urbana, pop, entretenimiento y tendencias."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Radio Uno",
+      "url": "https://www.radiouno.com.co",
+      "descripcion": "Cadena musical con programación popular, tropical y vallenata."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "La Cariñosa",
+      "url": "https://www.rcnradio.com",
+      "descripcion": "Cadena musical de RCN con programación popular, música regional y entretenimiento."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Olímpica Stereo",
+      "url": "https://olimpicastereo.com.co",
+      "descripcion": "Cadena radial con música tropical, vallenato, salsa, merengue y entretenimiento."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Tropicana",
+      "url": "https://www.tropicanafm.com",
+      "descripcion": "Emisora musical con salsa, música popular, vallenato y programación de entretenimiento."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Bésame",
+      "url": "https://www.besame.fm",
+      "descripcion": "Emisora musical romántica con baladas, pop y música para acompañar diferentes momentos."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Radio Tiempo",
+      "url": "https://radiotiempo.co",
+      "descripcion": "Emisora musical con programación romántica, pop y éxitos contemporáneos."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Los 40 Colombia",
+      "url": "https://los40.com.co",
+      "descripcion": "Emisora musical enfocada en éxitos actuales, pop, música urbana y entretenimiento."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Mix Radio",
+      "url": "https://mixradio.co",
+      "descripcion": "Emisora musical con programación de éxitos, música crossover y entretenimiento."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "HJCK",
+      "url": "https://www.hjck.com",
+      "descripcion": "Emisora cultural colombiana dedicada a la música, literatura, arte y pensamiento."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Radio Policía Nacional",
+      "url": "https://www.policia.gov.co",
+      "descripcion": "Servicio de comunicación institucional de la Policía Nacional con información, prevención y contenidos de interés público."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Colombia Estéreo - Ejército Nacional",
+      "url": "https://www.ejercito.mil.co",
+      "descripcion": "Red de emisoras institucionales del Ejército Nacional con contenidos informativos, culturales y de servicio público."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Red de Radio Universitaria de Colombia - RRUC",
+      "url": "https://radiouniversitaria.org",
+      "descripcion": "Red que reúne emisoras universitarias de Colombia, tanto de transmisión AM y FM como virtuales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "UN Radio",
+      "url": "https://unradio.unal.edu.co",
+      "descripcion": "Sistema de emisoras de la Universidad Nacional de Colombia con contenidos culturales, científicos y académicos."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Javeriana Estéreo",
+      "url": "https://www.javerianaestereo.com",
+      "descripcion": "Emisora universitaria con programación cultural, musical, educativa y de actualidad."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Univalle Estéreo",
+      "url": "https://www.univalle.edu.co",
+      "descripcion": "Emisora vinculada a la Universidad del Valle, con contenidos académicos, culturales y musicales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "UdeA Radio",
+      "url": "https://www.udea.edu.co",
+      "descripcion": "Medio universitario de la Universidad de Antioquia con programación cultural, educativa y científica."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Uninorte FM Estéreo",
+      "url": "https://www.uninorte.edu.co",
+      "descripcion": "Emisora universitaria de la Universidad del Norte, con contenidos culturales, musicales y académicos."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Emisoras de Colombia - Emisoras en Vivo",
+      "url": "https://emisorasenvivo.com.co/stations",
+      "descripcion": "Directorio de emisoras colombianas organizado por departamentos, ciudades y géneros musicales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Emisoras en Vivo Colombia",
+      "url": "https://emisoras-envivo.co/emisoras",
+      "descripcion": "Directorio de miles de emisoras colombianas con opciones para escuchar transmisiones en vivo y explorar por ubicación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Q Radio Colombia",
+      "url": "https://qradio.com.co",
+      "descripcion": "Directorio de emisoras con frecuencias AM y FM, municipios, distintivos de llamada y concesionarios."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Radio Garden",
+      "url": "https://radio.garden",
+      "descripcion": "Plataforma internacional para descubrir y escuchar emisoras de radio de diferentes ciudades del mundo mediante un mapa interactivo."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Oye Radio Emisoras",
+      "url": "https://oyeradioemisoras.com/colombia/",
+      "descripcion": "Directorio de emisoras colombianas AM y FM disponibles para escuchar por internet."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Radioko Colombia",
+      "url": "https://radioko.com/co/stations/",
+      "descripcion": "Directorio de emisoras colombianas organizado alfabéticamente y por géneros musicales."
+    }
+  ]
+}

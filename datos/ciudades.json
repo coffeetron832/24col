@@ -1,0 +1,194 @@
+[
+  {
+    "id": "block-ciudad-bogota",
+    "titulo": "Bogotá D.C.",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Secretaría de Hacienda (DIB)", "url": "https://www.haciendabogota.gov.co", "descripcion": "Pago de impuesto predial y vehículos en Bogotá" },
+      { "tipo": "sitio", "nombre": "Alcaldía Mayor de Bogotá", "url": "https://bogota.gov.co", "descripcion": "Portal único de trámites distritales" },
+      { "tipo": "sitio", "nombre": "EAAB - Acueducto de Bogotá", "url": "https://www.acueducto.com.co", "descripcion": "Duplicado y pago de factura de agua" },
+      { "tipo": "sitio", "nombre": "Enel Colombia", "url": "https://www.enel.com.co", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Vanti (Gas Natural)", "url": "https://www.grupovanti.com", "descripcion": "Pago de servicio de gas domiciliario" },
+      { "tipo": "sitio", "nombre": "Secretaría de Movilidad de Bogotá", "url": "https://www.movilidadbogota.gov.co", "descripcion": "Pico y placa, agendamiento y comparendos" }
+    ]
+  },
+  {
+    "id": "block-ciudad-medellin",
+    "titulo": "Medellín / Antioquia",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Hacienda Medellín", "url": "https://www.medellin.gov.co/hacienda", "descripcion": "Impuesto predial e industria y comercio" },
+      { "tipo": "sitio", "nombre": "Gobernación de Antioquia", "url": "https://www.antioquia.gov.co", "descripcion": "Impuesto vehicular de Antioquia" },
+      { "tipo": "sitio", "nombre": "Alcaldía de Medellín", "url": "https://www.medellin.gov.co", "descripcion": "Portal oficial del municipio" },
+      { "tipo": "sitio", "nombre": "EPM - Empresas Públicas de Medellín", "url": "https://www.epm.com.co", "descripcion": "Pago unificado de agua, luz y gas" },
+      { "tipo": "sitio", "nombre": "Secretaría de Movilidad de Medellín", "url": "https://www.medellin.gov.co/movilidad", "descripcion": "Pico y placa y trámites de tránsito" }
+    ]
+  },
+  {
+    "id": "block-ciudad-cali",
+    "titulo": "Cali / Valle del Cauca",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Hacienda Municipal de Cali", "url": "https://www.cali.gov.co/hacienda", "descripcion": "Impuesto predial e ICA" },
+      { "tipo": "sitio", "nombre": "Gobernación del Valle del Cauca", "url": "https://www.valledelcauca.gov.co", "descripcion": "Impuesto automotor del departamento" },
+      { "tipo": "sitio", "nombre": "Alcaldía de Santiago de Cali", "url": "https://www.cali.gov.co", "descripcion": "Ventanilla única de atención" },
+      { "tipo": "sitio", "nombre": "EMCALI", "url": "https://www.emcali.com.co", "descripcion": "Pago de energía, acueducto y alcantarillado" },
+      { "tipo": "sitio", "nombre": "Gases del Occidente", "url": "https://www.gdo.com.co", "descripcion": "Pago y duplicado de factura de gas natural" },
+      { "tipo": "sitio", "nombre": "Secretaría de Movilidad de Cali", "url": "https://www.cali.gov.co/movilidad", "descripcion": "Servicios de tránsito y pico y placa" }
+    ]
+  },
+  {
+    "id": "block-ciudad-barranquilla",
+    "titulo": "Barranquilla / Atlántico",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Gerencia de Ingresos - Barranquilla", "url": "https://www.barranquilla.gov.co/hacienda", "descripcion": "Impuesto predial distrital" },
+      { "tipo": "sitio", "nombre": "Gobernación del Atlántico", "url": "https://www.atlantico.gov.co", "descripcion": "Impuesto sobre vehículos automotores" },
+      { "tipo": "sitio", "nombre": "Alcaldía de Barranquilla", "url": "https://www.barranquilla.gov.co", "descripcion": "Portales de atención distrital" },
+      { "tipo": "sitio", "nombre": "Triple A", "url": "https://www.aaa.com.co", "descripcion": "Pago de factura de acueducto, alcantarillado y aseo" },
+      { "tipo": "sitio", "nombre": "Air-e", "url": "https://www.air-e.com", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Gases del Caribe", "url": "https://www.gascaribe.com", "descripcion": "Pago y duplicado de factura de gas" },
+      { "tipo": "sitio", "nombre": "Secretaría de Tránsito de Barranquilla", "url": "https://www.barranquilla.gov.co/transito", "descripcion": "Trámites y consultas de movilidad" }
+    ]
+  },
+  {
+    "id": "block-ciudad-cartagena",
+    "titulo": "Cartagena / Bolívar",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Cartagena", "url": "https://www.cartagena.gov.co", "descripcion": "Portal oficial distrital; impuesto predial e ICA" },
+      { "tipo": "sitio", "nombre": "Gobernación de Bolívar", "url": "https://www.bolivar.gov.co", "descripcion": "Impuesto vehicular del departamento" },
+      { "tipo": "sitio", "nombre": "Acuacar (Aguas de Cartagena)", "url": "https://www.acuacar.com", "descripcion": "Pago y duplicado de factura de agua" },
+      { "tipo": "sitio", "nombre": "Afinia (Grupo EPM)", "url": "https://www.afinia.com.co", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Surtigas", "url": "https://www.surtigas.com.co", "descripcion": "Pago de factura de gas domiciliario" },
+      { "tipo": "sitio", "nombre": "DATT Cartagena", "url": "https://www.transitocartagena.gov.co", "descripcion": "Trámites, comparendos y pico y placa" }
+    ]
+  },
+  {
+    "id": "block-ciudad-bucaramanga",
+    "titulo": "Bucaramanga / Santander",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Bucaramanga", "url": "https://www.bucaramanga.gov.co", "descripcion": "Portal oficial; pago predial e impuestos locales" },
+      { "tipo": "sitio", "nombre": "Gobernación de Santander", "url": "https://www.santander.gov.co", "descripcion": "Impuesto sobre vehículos automotores" },
+      { "tipo": "sitio", "nombre": "amb (Acueducto Metropolitano de Bucaramanga)", "url": "https://www.amb.com.co", "descripcion": "Pago de factura de agua" },
+      { "tipo": "sitio", "nombre": "ESSA (Electrificadora de Santander)", "url": "https://www.essa.com.co", "descripcion": "Pago de servicio de energía" },
+      { "tipo": "sitio", "nombre": "Gasoriente", "url": "https://www.grupovanti.com", "descripcion": "Pago de factura de gas domiciliario" },
+      { "tipo": "sitio", "nombre": "Tránsito Bucaramanga", "url": "https://www.transitobucaramanga.gov.co", "descripcion": "Trámites, fotomultas y pico y placa" }
+    ]
+  },
+  {
+    "id": "block-ciudad-pereira",
+    "titulo": "Pereira / Risaralda",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Pereira", "url": "https://www.pereira.gov.co", "descripcion": "Portal oficial municipal; impuesto predial y tributos locales" },
+      { "tipo": "sitio", "nombre": "Gobernación de Risaralda", "url": "https://www.risaralda.gov.co", "descripcion": "Impuesto vehicular de Risaralda" },
+      { "tipo": "sitio", "nombre": "Aguas y Aguas de Pereira", "url": "https://www.aguasyaguas.com.co", "descripcion": "Pago de factura de acueducto" },
+      { "tipo": "sitio", "nombre": "Energía de Pereira", "url": "https://www.energiadepereira.com", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Efigas", "url": "https://www.efigas.com.co", "descripcion": "Pago de factura de gas natural" },
+      { "tipo": "sitio", "nombre": "Instituto de Tránsito de Pereira", "url": "https://www.pereira.gov.co/transito", "descripcion": "Trámites de movilidad y pico y placa" }
+    ]
+  },
+  {
+    "id": "block-ciudad-manizales",
+    "titulo": "Manizales / Caldas",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Manizales", "url": "https://manizales.gov.co", "descripcion": "Portal institucional; impuesto predial y consulta tributaria" },
+      { "tipo": "sitio", "nombre": "Gobernación de Caldas", "url": "https://caldas.gov.co", "descripcion": "Impuesto vehicular de Caldas" },
+      { "tipo": "sitio", "nombre": "Aguas de Manizales", "url": "https://www.aguasdemanizales.com.co", "descripcion": "Pago de servicio de acueducto y alcantarillado" },
+      { "tipo": "sitio", "nombre": "CHEC (Grupo EPM)", "url": "https://www.chec.com.co", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Efigas", "url": "https://www.efigas.com.co", "descripcion": "Pago de factura de gas natural" },
+      { "tipo": "sitio", "nombre": "STT Manizales", "url": "https://manizales.gov.co/transito", "descripcion": "Servicios de tránsito y comparendos" }
+    ]
+  },
+  {
+    "id": "block-ciudad-cucuta",
+    "titulo": "Cúcuta / Norte de Santander",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Cúcuta", "url": "https://cucuta.gov.co", "descripcion": "Portal municipal; impuesto predial e industria y comercio" },
+      { "tipo": "sitio", "nombre": "Gobernación de Norte de Santander", "url": "https://www.nortedesantander.gov.co", "descripcion": "Pago de impuesto vehicular" },
+      { "tipo": "sitio", "nombre": "EIS Cúcuta / Veolia Cúcuta", "url": "https://www.veolia.com.co/cucuta", "descripcion": "Pago de agua y aseo urbano" },
+      { "tipo": "sitio", "nombre": "CENS (Grupo EPM)", "url": "https://www.cens.com.co", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Gases del Oriente", "url": "https://www.gaspaisas.com.co", "descripcion": "Pago de factura de gas domiciliario" },
+      { "tipo": "sitio", "nombre": "Secretaría de Tránsito de Cúcuta", "url": "https://cucuta.gov.co/transito", "descripcion": "Consultas, comparendos y pico y placa" }
+    ]
+  },
+  {
+    "id": "block-ciudad-ibague",
+    "titulo": "Ibagué / Tolima",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Ibagué", "url": "https://ibague.gov.co", "descripcion": "Portal único de servicios; impuesto predial unificado" },
+      { "tipo": "sitio", "nombre": "Gobernación del Tolima", "url": "https://www.tolima.gov.co", "descripcion": "Impuesto sobre vehículos automotores" },
+      { "tipo": "sitio", "nombre": "IBAL (Empresa Ibaguereña de Acueducto)", "url": "https://www.ibal.gov.co", "descripcion": "Pago y duplicado de factura de agua" },
+      { "tipo": "sitio", "nombre": "CELSIA", "url": "https://www.celsia.com", "descripcion": "Pago de servicio de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Alcanos de Colombia", "url": "https://www.alcanos.com.co", "descripcion": "Pago de factura de gas natural" },
+      { "tipo": "sitio", "nombre": "Secretaría de Movilidad de Ibagué", "url": "https://ibague.gov.co/movilidad", "descripcion": "Trámites, trámites RUNT y pico y placa" }
+    ]
+  },
+  {
+    "id": "block-ciudad-santamarta",
+    "titulo": "Santa Marta / Magdalena",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Santa Marta", "url": "https://santamarta.gov.co", "descripcion": "Portal distrital; impuestos distritales y predial" },
+      { "tipo": "sitio", "nombre": "Gobernación del Magdalena", "url": "https://www.magdalena.gov.co", "descripcion": "Impuesto vehicular del departamento" },
+      { "tipo": "sitio", "nombre": "ESSMAR E.S.P.", "url": "https://www.essmar.gov.co", "descripcion": "Servicios de acueducto y alcantarillado" },
+      { "tipo": "sitio", "nombre": "Air-e", "url": "https://www.air-e.com", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Gases del Caribe", "url": "https://www.gascaribe.com", "descripcion": "Pago de factura de gas domiciliario" },
+      { "tipo": "sitio", "nombre": "STTM Santa Marta", "url": "https://santamarta.gov.co/transito", "descripcion": "Trámites de tránsito y movilidad" }
+    ]
+  },
+  {
+    "id": "block-ciudad-monteria",
+    "titulo": "Montería / Córdoba",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Montería", "url": "https://www.monteria.gov.co", "descripcion": "Portal oficial; factura predial unificada, trámites y boletines" },
+      { "tipo": "sitio", "nombre": "Gobernación de Córdoba - Impuesto Vehicular", "url": "https://www.cordoba.gov.co", "descripcion": "Liquidación y pago de impuesto de vehículos" },
+      { "tipo": "sitio", "nombre": "Veolia Montería", "url": "https://www.veolia.com.co/monteria", "descripcion": "Pago de factura de acueducto y alcantarillado" },
+      { "tipo": "sitio", "nombre": "Afinia (Grupo EPM)", "url": "https://www.afinia.com.co", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Surtigas", "url": "https://www.surtigas.com.co", "descripcion": "Pago y gestión de servicio de gas natural" },
+      { "tipo": "sitio", "nombre": "Secretaría de Tránsito de Montería", "url": "https://www.monteria.gov.co/transito", "descripcion": "Consulta de pico y placa, trámites y acuerdos de pago" }
+    ]
+  },
+  {
+    "id": "block-ciudad-pasto",
+    "titulo": "Pasto / Nariño",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Pasto", "url": "https://pasto.gov.co", "descripcion": "Portal institucional; impuesto predial municipal" },
+      { "tipo": "sitio", "nombre": "Gobernación de Nariño", "url": "https://www.narino.gov.co", "descripcion": "Impuesto vehicular de Nariño" },
+      { "tipo": "sitio", "nombre": "EMPOPASTO", "url": "https://www.empopasto.com.co", "descripcion": "Pago de factura de acueducto y alcantarillado" },
+      { "tipo": "sitio", "nombre": "CEDENAR", "url": "https://www.cedenar.com.co", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Alcanos de Colombia", "url": "https://www.alcanos.com.co", "descripcion": "Pago de servicio de gas domiciliario" },
+      { "tipo": "sitio", "nombre": "Subsecretaría de Tránsito de Pasto", "url": "https://pasto.gov.co/transito", "descripcion": "Servicios de movilidad y comparendos" }
+    ]
+  },
+  {
+    "id": "block-ciudad-sincelejo",
+    "titulo": "Sincelejo / Sucre",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Sincelejo", "url": "https://www.sincelejo.gov.co", "descripcion": "Portal oficial; impuesto predial unificado e ICA; atención al ciudadano" },
+      { "tipo": "sitio", "nombre": "Gobernación de Sucre", "url": "https://www.sucre.gov.co", "descripcion": "Impuesto sobre vehículos automotores de Sucre" },
+      { "tipo": "sitio", "nombre": "VeaA (Aqualectra / Veolia)", "url": "https://www.veolia.com.co/sincelejo", "descripcion": "Pago de factura de acueducto y alcantarillado" },
+      { "tipo": "sitio", "nombre": "Afinia (Grupo EPM)", "url": "https://www.afinia.com.co", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Surtigas", "url": "https://www.surtigas.com.co", "descripcion": "Pago y servicios de gas natural" },
+      { "tipo": "sitio", "nombre": "Secretaría de Tránsito y Transporte de Sincelejo", "url": "https://www.sincelejo.gov.co/transito", "descripcion": "Trámites de vehículos, licencias y comparendos" }
+    ]
+  },
+  {
+    "id": "block-ciudad-villavicencio",
+    "titulo": "Villavicencio / Meta",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Villavicencio", "url": "https://villavicencio.gov.co", "descripcion": "Portal del municipio; impuesto predial unificado" },
+      { "tipo": "sitio", "nombre": "Gobernación del Meta", "url": "https://www.meta.gov.co", "descripcion": "Impuesto sobre vehículos automotores" },
+      { "tipo": "sitio", "nombre": "EAAV (Empresa de Acueducto de Villavicencio)", "url": "https://www.eaav.gov.co", "descripcion": "Pago de factura de agua" },
+      { "tipo": "sitio", "nombre": "EMSA (Electrificadora del Meta)", "url": "https://www.emsa.com.co", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Llanogas", "url": "https://www.llanogas.com", "descripcion": "Pago y trámites de gas domiciliario" },
+      { "tipo": "sitio", "nombre": "Secretaría de Movilidad Villavicencio", "url": "https://villavicencio.gov.co/movilidad", "descripcion": "Servicios de tránsito y pico y placa" }
+    ]
+  },
+  {
+    "id": "block-ciudad-valledupar",
+    "titulo": "Valledupar / Cesar",
+    "enlaces": [
+      { "tipo": "sitio", "nombre": "Alcaldía de Valledupar", "url": "https://valledupar.gov.co", "descripcion": "Portal único de atención; pago de predial e ICA" },
+      { "tipo": "sitio", "nombre": "Gobernación del Cesar", "url": "https://www.cesar.gov.co", "descripcion": "Impuesto sobre vehículos automotores" },
+      { "tipo": "sitio", "nombre": "EMDUPAR", "url": "https://www.emdupar.gov.co", "descripcion": "Pago de factura de acueducto y alcantarillado" },
+      { "tipo": "sitio", "nombre": "Afinia (Grupo EPM)", "url": "https://www.afinia.com.co", "descripcion": "Pago de factura de energía eléctrica" },
+      { "tipo": "sitio", "nombre": "Gases del Caribe", "url": "https://www.gascaribe.com", "descripcion": "Pago de factura de gas natural" },
+      { "tipo": "sitio", "nombre": "Tránsito Valledupar", "url": "https://valledupar.gov.co/transito", "descripcion": "Trámites, comparendos y movilidad" }
+    ]
+  }
+]

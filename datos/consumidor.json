@@ -1,0 +1,120 @@
+{
+  "id": "block-consumidor",
+  "titulo": "Consumidor",
+  "enlaces": [
+    {
+      "tipo": "sitio",
+      "nombre": "SIC - Protección al consumidor",
+      "url": "https://www.sic.gov.co",
+      "descripcion": "Quejas, orientación, vigilancia y protección de los derechos de los consumidores en Colombia."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "SIC - Denuncias de protección al consumidor",
+      "url": "https://denuncias.sic.gov.co/consumidor/consumidor/paso0",
+      "descripcion": "Canal para denunciar posibles infracciones a las normas de protección al consumidor."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "SIC Facilita",
+      "url": "https://sicfacilita.sic.gov.co/SICFacilita/index.xhtml",
+      "descripcion": "Plataforma gratuita de conciliación y facilitación de acuerdos entre consumidores y proveedores."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "SIC - Demande Aquí",
+      "url": "https://servicioslinea.sic.gov.co/servilinea/ServiLinea/DemandasProteccion/",
+      "descripcion": "Portal para presentar demandas de protección al consumidor cuando se busca una solución particular ante la SIC."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Observatorio de Comercio Electrónico - MinTIC",
+      "url": "https://observatorioecommerce.mintic.gov.co",
+      "descripcion": "Información, estudios, estadísticas y normatividad relacionada con el comercio electrónico en Colombia."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Ley 1480 de 2011 - Estatuto del Consumidor",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44306",
+      "descripcion": "Normativa colombiana que establece los derechos y deberes de consumidores y proveedores."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Mercado Libre Colombia",
+      "url": "https://www.mercadolibre.com.co",
+      "descripcion": "Marketplace para comprar y vender productos de diferentes categorías, con tiendas oficiales y herramientas de protección de compras."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Falabella Colombia",
+      "url": "https://www.falabella.com.co/falabella-co",
+      "descripcion": "Tienda online y marketplace con productos de tecnología, moda, hogar, electrodomésticos y otras categorías."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Alkosto",
+      "url": "https://www.alkosto.com",
+      "descripcion": "Comercio colombiano especializado en tecnología, celulares, computadores, electrodomésticos y productos para el hogar."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Ktronix",
+      "url": "https://www.ktronix.com",
+      "descripcion": "Tienda especializada en tecnología, accesorios, celulares, computadores, audio y electrónica."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Alkomprar",
+      "url": "https://www.alkomprar.com",
+      "descripcion": "Comercio de productos tecnológicos, electrodomésticos, celulares, computadores y artículos para el hogar."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Almacenes Éxito",
+      "url": "https://www.exito.com",
+      "descripcion": "Plataforma de comercio electrónico para comprar mercado, tecnología, electrodomésticos, hogar, moda y otros productos."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Jumbo Colombia",
+      "url": "https://www.jumbocolombia.com",
+      "descripcion": "Supermercado online con productos de alimentación, tecnología, electrodomésticos, hogar y cuidado personal."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Olímpica",
+      "url": "https://www.olimpica.com",
+      "descripcion": "Tienda online colombiana con productos de supermercado, medicamentos, tecnología, electrodomésticos y hogar."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Homecenter Colombia",
+      "url": "https://www.homecenter.com.co/homecenter-co/",
+      "descripcion": "Tienda online especializada en construcción, herramientas, decoración, muebles, tecnología y mejoramiento del hogar."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Makro Colombia",
+      "url": "https://www.makro.com.co",
+      "descripcion": "Comercio mayorista y minorista de alimentos, productos de consumo, artículos para negocios y hogar."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Almacenes La 13",
+      "url": "https://www.almacenesla13.com",
+      "descripcion": "Comercio colombiano con productos de diferentes categorías y opciones de compra."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Steren Colombia",
+      "url": "https://www.steren.com.co",
+      "descripcion": "Tienda especializada en electrónica, accesorios tecnológicos, cables, conectividad, audio y componentes."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Pillelo - Comparador de precios",
+      "url": "https://pillelo.com.co",
+      "descripcion": "Herramienta para comparar precios de productos en diferentes comercios y encontrar opciones de compra en Colombia."
+    }
+  ]
+}

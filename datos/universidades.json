@@ -1,0 +1,558 @@
+{
+  "id": "block-universidades",
+  "titulo": "Universidades",
+  "enlaces": [
+    {
+      "tipo": "sitio",
+      "nombre": "Corporación Universidad de la Costa - CUC",
+      "url": "https://www.cuc.edu.co",
+      "descripcion": "Universidad privada ubicada en Barranquilla, especializada en formación profesional e investigación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Corporación Universidad del Sinú - Elías Bechara Zainúm - UNISINÚ",
+      "url": "https://www.unisinu.edu.co",
+      "descripcion": "Universidad privada con sede principal en Montería y presencia en otras ciudades."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Corporación Universidad Piloto de Colombia",
+      "url": "https://www.unipiloto.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con sede también en Girardot."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Dirección de Educación Policial",
+      "url": "https://www.policia.edu.co",
+      "descripcion": "Institución pública de educación superior vinculada a la formación profesional policial."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Escuela Naval de Cadetes Almirante Padilla",
+      "url": "https://www.escuelanaval.edu.co",
+      "descripcion": "Institución pública de educación superior especializada en formación naval y marítima, ubicada en Cartagena."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Fundación Universidad Autónoma de Colombia - FUAC",
+      "url": "https://www.fuac.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con programas de formación profesional."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Fundación Universidad de América",
+      "url": "https://www.uamerica.edu.co",
+      "descripcion": "Universidad privada de Bogotá orientada a la ingeniería, economía, arquitectura y otras áreas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Fundación Universidad de Bogotá Jorge Tadeo Lozano",
+      "url": "https://www.utadeo.edu.co",
+      "descripcion": "Universidad privada con sede principal en Bogotá y seccional en Cartagena."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Pontificia Universidad Javeriana",
+      "url": "https://www.javeriana.edu.co",
+      "descripcion": "Universidad privada de tradición jesuita, con sedes en Bogotá y Cali."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Antonio Nariño",
+      "url": "https://www.uan.edu.co",
+      "descripcion": "Universidad privada con sede principal en Bogotá y presencia en diferentes regiones del país."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Autónoma de Bucaramanga - UNAB",
+      "url": "https://www.unab.edu.co",
+      "descripcion": "Universidad privada ubicada en Bucaramanga, con formación en diversas áreas profesionales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Autónoma de Manizales",
+      "url": "https://www.autonoma.edu.co",
+      "descripcion": "Universidad privada ubicada en Manizales, con programas de pregrado y posgrado."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Autónoma de Occidente",
+      "url": "https://www.uao.edu.co",
+      "descripcion": "Universidad privada ubicada en Cali, con énfasis en tecnología, innovación y formación profesional."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Autónoma del Caribe",
+      "url": "https://www.uac.edu.co",
+      "descripcion": "Universidad privada ubicada en Barranquilla, con programas en diferentes disciplinas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Autónoma Indígena Intercultural - UAIIN",
+      "url": "https://www.uaiinpebi-cric.edu.co",
+      "descripcion": "Universidad pública indígena ubicada en Popayán, orientada a la educación propia e intercultural."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Autónoma Latinoamericana - UNAULA",
+      "url": "https://www.unaula.edu.co",
+      "descripcion": "Universidad privada ubicada en Medellín, con programas en ciencias sociales, derecho y otras áreas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Católica de Colombia",
+      "url": "https://www.ucatolica.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con formación en derecho, ingeniería, psicología y otras disciplinas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Católica de Manizales",
+      "url": "https://www.ucm.edu.co",
+      "descripcion": "Universidad privada ubicada en Manizales, con orientación humanística y profesional."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Católica de Oriente",
+      "url": "https://www.uco.edu.co",
+      "descripcion": "Universidad privada ubicada en Rionegro, Antioquia, con oferta académica en distintas áreas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Católica de Pereira",
+      "url": "https://www.ucp.edu.co",
+      "descripcion": "Universidad privada ubicada en Pereira, con programas de formación profesional."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Católica Luis Amigó",
+      "url": "https://www.ucatolicaluisamigo.edu.co",
+      "descripcion": "Universidad privada con sede principal en Medellín y presencia en otras ciudades."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Central",
+      "url": "https://www.ucentral.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con programas en ciencias sociales, ingeniería, economía y arte."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad CES",
+      "url": "https://www.ces.edu.co",
+      "descripcion": "Universidad privada ubicada en Medellín, reconocida por su formación en salud y otras disciplinas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad CESMAG",
+      "url": "https://www.iucesmag.edu.co",
+      "descripcion": "Universidad privada ubicada en Pasto, con oferta académica en diferentes áreas profesionales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Colegio Mayor de Cundinamarca",
+      "url": "https://www.unicolmayor.edu.co",
+      "descripcion": "Universidad pública ubicada en Bogotá, con formación profesional en distintas disciplinas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Cooperativa de Colombia",
+      "url": "https://www.ucc.edu.co",
+      "descripcion": "Universidad privada con sede principal en Medellín y presencia en múltiples ciudades colombianas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Antioquia",
+      "url": "https://www.udea.edu.co",
+      "descripcion": "Universidad pública departamental con sede principal en Medellín y múltiples sedes regionales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Boyacá",
+      "url": "https://www.uniboyaca.edu.co",
+      "descripcion": "Universidad privada ubicada en Tunja, con programas de formación profesional y posgrado."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Caldas",
+      "url": "https://www.ucaldas.edu.co",
+      "descripcion": "Universidad pública ubicada en Manizales, con formación académica e investigación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Cartagena",
+      "url": "https://www.unicartagena.edu.co",
+      "descripcion": "Universidad pública ubicada en Cartagena, con amplia trayectoria académica e investigativa."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Ciencias Aplicadas y Ambientales - UDCA",
+      "url": "https://www.udca.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con énfasis en ciencias ambientales, salud y ciencias aplicadas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Córdoba",
+      "url": "https://www.unicordoba.edu.co",
+      "descripcion": "Universidad pública ubicada en Montería, con programas de pregrado, posgrado e investigación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Cundinamarca",
+      "url": "https://www.ucundinamarca.edu.co",
+      "descripcion": "Universidad pública departamental con sede principal en Fusagasugá y diferentes seccionales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Ibagué",
+      "url": "https://www.unibague.edu.co",
+      "descripcion": "Universidad privada ubicada en Ibagué, con formación profesional e investigación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Investigación y Desarrollo - UDI",
+      "url": "https://www.udi.edu.co",
+      "descripcion": "Universidad privada ubicada en Bucaramanga, con programas en tecnología, ingeniería y otras áreas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de La Guajira",
+      "url": "https://www.uniguajira.edu.co",
+      "descripcion": "Universidad pública ubicada en Riohacha, con presencia regional y enfoque intercultural."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de La Sabana",
+      "url": "https://www.unisabana.edu.co",
+      "descripcion": "Universidad privada ubicada en Chía, Cundinamarca, con programas de pregrado y posgrado."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de La Salle",
+      "url": "https://www.lasalle.edu.co",
+      "descripcion": "Universidad privada de tradición lasallista, con sede principal en Bogotá."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de los Andes",
+      "url": "https://www.uniandes.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, reconocida por su actividad académica e investigativa."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de los Llanos",
+      "url": "https://www.unillanos.edu.co",
+      "descripcion": "Universidad pública ubicada en Villavicencio, con énfasis en el desarrollo de la Orinoquía."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de los Pueblos Pastos y Quillasingas - UNIPUEBLOS",
+      "url": "https://www.unipueblos.edu.co",
+      "descripcion": "Universidad pública indígena de carácter especial, ubicada en Ipiales, Nariño."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Manizales",
+      "url": "https://www.umanizales.edu.co",
+      "descripcion": "Universidad privada ubicada en Manizales, con programas profesionales y de posgrado."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Medellín",
+      "url": "https://www.udem.edu.co",
+      "descripcion": "Universidad privada ubicada en Medellín, con formación profesional e investigación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Nariño",
+      "url": "https://www.udenar.edu.co",
+      "descripcion": "Universidad pública ubicada en Pasto, con presencia regional en el departamento de Nariño."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Pamplona",
+      "url": "https://www.unipamplona.edu.co",
+      "descripcion": "Universidad pública ubicada en Pamplona, Norte de Santander, con presencia regional."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de San Buenaventura",
+      "url": "https://www.usbbog.edu.co",
+      "descripcion": "Universidad privada de tradición franciscana, con sedes en Bogotá, Medellín, Cali y Cartagena."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Santander - UDES",
+      "url": "https://www.udes.edu.co",
+      "descripcion": "Universidad privada con sede principal en Bucaramanga y presencia en otras ciudades."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad de Sucre",
+      "url": "https://www.unisucre.edu.co",
+      "descripcion": "Universidad pública ubicada en Sincelejo, con oferta académica en diferentes disciplinas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad del Atlántico",
+      "url": "https://www.uniatlantico.edu.co",
+      "descripcion": "Universidad pública ubicada en Puerto Colombia, con amplia oferta académica."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad del Cauca",
+      "url": "https://www.unicauca.edu.co",
+      "descripcion": "Universidad pública ubicada en Popayán, con trayectoria histórica en educación e investigación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad del Magdalena",
+      "url": "https://www.unimagdalena.edu.co",
+      "descripcion": "Universidad pública ubicada en Santa Marta, con programas de formación profesional y posgrado."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad del Norte",
+      "url": "https://www.uninorte.edu.co",
+      "descripcion": "Universidad privada ubicada en Barranquilla, reconocida por su actividad académica e investigativa."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad del Pacífico",
+      "url": "https://www.unipacifico.edu.co",
+      "descripcion": "Universidad pública ubicada en Buenaventura, orientada al desarrollo de la región Pacífica."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad del Quindío",
+      "url": "https://www.uniquindio.edu.co",
+      "descripcion": "Universidad pública ubicada en Armenia, con programas de formación profesional y posgrado."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad del Rosario",
+      "url": "https://www.urosario.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con trayectoria en educación superior e investigación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad del Tolima",
+      "url": "https://www.ut.edu.co",
+      "descripcion": "Universidad pública ubicada en Ibagué, con oferta académica en diferentes áreas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad del Valle",
+      "url": "https://www.univalle.edu.co",
+      "descripcion": "Universidad pública con sede principal en Cali y presencia en distintos municipios del Valle del Cauca."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Distrital Francisco José de Caldas",
+      "url": "https://www.udistrital.edu.co",
+      "descripcion": "Universidad pública de Bogotá, especializada en formación profesional, investigación y tecnología."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad EAFIT",
+      "url": "https://www.eafit.edu.co",
+      "descripcion": "Universidad privada ubicada en Medellín, con enfoque en innovación, ingeniería, negocios y ciencias."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad EAN",
+      "url": "https://universidadean.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con énfasis en emprendimiento, administración y sostenibilidad."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad ECCI",
+      "url": "https://www.ecci.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con programas en ingeniería, tecnología y otras disciplinas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad EIA",
+      "url": "https://www.eia.edu.co",
+      "descripcion": "Universidad privada ubicada en Envigado, Antioquia, con énfasis en ingeniería, ciencias y administración."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad El Bosque",
+      "url": "https://www.unbosque.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con oferta académica en salud, ciencias, arte y tecnología."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Externado de Colombia",
+      "url": "https://www.uexternado.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, reconocida por su trayectoria en derecho y ciencias sociales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Especial del Ministerio Público - UEMP",
+      "url": "https://uemp.edu.co",
+      "descripcion": "Universidad pública de carácter especial ubicada en Bogotá, vinculada al ámbito del Ministerio Público."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Escuela Colombiana de Ingeniería Julio Garavito",
+      "url": "https://www.escuelaing.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con énfasis en ingeniería, ciencias y tecnología."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Francisco de Paula Santander",
+      "url": "https://ww2.ufps.edu.co",
+      "descripcion": "Universidad pública ubicada en Cúcuta, con programas académicos de pregrado y posgrado."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad FUCS",
+      "url": "https://www.fucsalud.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, especializada en ciencias de la salud."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad ICESI",
+      "url": "https://www.icesi.edu.co",
+      "descripcion": "Universidad privada ubicada en Cali, reconocida por su formación en negocios, ciencias e ingeniería."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad INCCA de Colombia",
+      "url": "https://www.unincca.edu.co",
+      "descripcion": "Universidad privada ubicada en Bogotá, con formación académica en distintas áreas profesionales."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Industrial de Santander - UIS",
+      "url": "https://www.uis.edu.co",
+      "descripcion": "Universidad pública ubicada en Bucaramanga, con trayectoria en ingeniería, ciencias e investigación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Internacional del Trópico Americano - UNITRÓPICO",
+      "url": "https://www.unitropico.edu.co",
+      "descripcion": "Universidad pública ubicada en Yopal, Casanare, orientada al desarrollo regional."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad La Gran Colombia",
+      "url": "https://www.ugc.edu.co",
+      "descripcion": "Universidad privada con sede principal en Bogotá y seccional en Armenia."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Libre",
+      "url": "https://www.unilibre.edu.co",
+      "descripcion": "Universidad privada con sede principal en Bogotá y seccionales en varias ciudades del país."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Mariana",
+      "url": "https://www.umariana.edu.co",
+      "descripcion": "Universidad privada ubicada en Pasto, con programas profesionales y de posgrado."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Manuela Beltrán",
+      "url": "https://www.umb.edu.co",
+      "descripcion": "Universidad privada con sede principal en Bogotá y presencia en Bucaramanga."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Metropolitana",
+      "url": "https://www.unimetro.edu.co",
+      "descripcion": "Universidad privada ubicada en Barranquilla, con especial presencia en ciencias de la salud."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Militar Nueva Granada",
+      "url": "https://www.umng.edu.co",
+      "descripcion": "Universidad pública ubicada en Bogotá y Cajicá, vinculada al sector de defensa y formación profesional."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Nacional Abierta y a Distancia - UNAD",
+      "url": "https://www.unad.edu.co",
+      "descripcion": "Universidad pública con cobertura nacional, especializada en educación abierta y a distancia."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Nacional de Colombia",
+      "url": "https://unal.edu.co",
+      "descripcion": "Universidad pública nacional con sedes en Bogotá, Medellín, Manizales, Palmira y otras regiones."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Pedagógica Nacional",
+      "url": "https://www.pedagogica.edu.co",
+      "descripcion": "Universidad pública ubicada en Bogotá, especializada en educación, pedagogía e investigación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Pedagógica y Tecnológica de Colombia - UPTC",
+      "url": "https://www.uptc.edu.co",
+      "descripcion": "Universidad pública con sede principal en Tunja y seccionales en Boyacá."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Pontificia Bolivariana - UPB",
+      "url": "https://www.upb.edu.co",
+      "descripcion": "Universidad privada de tradición católica, con sedes en Medellín, Bucaramanga, Palmira y Montería."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Popular del Cesar",
+      "url": "https://www.unicesar.edu.co",
+      "descripcion": "Universidad pública con sede principal en Valledupar y seccional en Aguachica."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Santiago de Cali",
+      "url": "https://www.usc.edu.co",
+      "descripcion": "Universidad privada ubicada en Cali, con presencia académica en el Valle del Cauca."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Santo Tomás",
+      "url": "https://www.usta.edu.co",
+      "descripcion": "Universidad privada de tradición dominicana, con sedes en Bogotá, Bucaramanga, Tunja y Villavicencio."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Sergio Arboleda",
+      "url": "https://www.usergioarboleda.edu.co",
+      "descripcion": "Universidad privada con sede principal en Bogotá y seccional en Santa Marta."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Simón Bolívar",
+      "url": "https://www.unisimon.edu.co",
+      "descripcion": "Universidad privada con sede principal en Barranquilla y presencia en otras ciudades."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Surcolombiana",
+      "url": "https://www.usco.edu.co",
+      "descripcion": "Universidad pública con sede principal en Neiva y presencia en otros municipios del Huila."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Tecnológica de Bolívar",
+      "url": "https://www.utb.edu.co",
+      "descripcion": "Universidad privada ubicada en Cartagena, con énfasis en ingeniería, negocios e innovación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Tecnológica de Pereira - UTP",
+      "url": "https://www.utp.edu.co",
+      "descripcion": "Universidad pública ubicada en Pereira, con énfasis en ingeniería, ciencias y tecnología."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Universidad Tecnológica del Chocó Diego Luis Córdoba",
+      "url": "https://www.utch.edu.co",
+      "descripcion": "Universidad pública ubicada en Quibdó, orientada al desarrollo de la región del Chocó."
+    }
+  ]
+}

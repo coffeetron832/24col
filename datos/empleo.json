@@ -1,0 +1,7 @@
+{
+  "id": "block-empleo",
+  "titulo": "Empleo",
+  "enlaces": [
+    { "tipo": "sitio", "nombre": "Servicio Público de Empleo", "url": "https://www.serviciodeempleo.gov.co", "descripcion": "Red oficial de agencias de empleo, vacantes y orientación laboral" }
+  ]
+}

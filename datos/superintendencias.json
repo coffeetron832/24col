@@ -1,0 +1,66 @@
+{
+  "id": "block-superintendencias",
+  "titulo": "Superintendencias",
+  "enlaces": [
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia de Industria y Comercio (SIC)",
+      "url": "https://www.sic.gov.co",
+      "descripcion": "Protección al consumidor, libre competencia, protección de datos personales, propiedad industrial y metrología legal."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia Financiera de Colombia (SFC)",
+      "url": "https://www.superfinanciera.gov.co",
+      "descripcion": "Inspección, vigilancia y control de bancos, entidades financieras, aseguradoras, fondos y mercados de valores. Protección al consumidor financiero."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia de Sociedades (Supersociedades)",
+      "url": "https://www.supersociedades.gov.co",
+      "descripcion": "Vigilancia y supervisión de sociedades comerciales, procesos de insolvencia empresarial, reorganización, liquidación y cumplimiento societario."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia Nacional de Salud (Supersalud)",
+      "url": "https://www.supersalud.gov.co",
+      "descripcion": "Inspección, vigilancia y control del sistema de salud colombiano, EPS, IPS y demás entidades vigiladas. Protección de los derechos de los usuarios de salud."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia de Servicios Públicos Domiciliarios (Superservicios)",
+      "url": "https://www.superservicios.gov.co",
+      "descripcion": "Vigilancia y control de las empresas prestadoras de servicios públicos domiciliarios de agua, alcantarillado, aseo, energía y gas."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia de Transporte (Supertransporte)",
+      "url": "https://www.supertransporte.gov.co",
+      "descripcion": "Inspección, vigilancia y control del sector transporte, incluyendo transporte terrestre, puertos, infraestructura y protección de los usuarios."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia de Notariado y Registro (SNR)",
+      "url": "https://www.supernotariado.gov.co",
+      "descripcion": "Orientación y vigilancia de los servicios notariales y registrales, registro de instrumentos públicos y seguridad jurídica de la propiedad inmobiliaria."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia de Vigilancia y Seguridad Privada (Supervigilancia)",
+      "url": "https://www.supervigilancia.gov.co",
+      "descripcion": "Inspección, vigilancia y control de empresas y servicios de vigilancia y seguridad privada, incluyendo empresas de escoltas, transporte de valores y capacitación."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia de la Economía Solidaria (Supersolidaria)",
+      "url": "https://www.supersolidaria.gov.co",
+      "descripcion": "Supervisión y vigilancia de cooperativas, fondos de empleados, asociaciones mutuales y demás organizaciones de economía solidaria."
+    },
+    {
+      "tipo": "sitio",
+      "nombre": "Superintendencia del Subsidio Familiar (Supersubsidio)",
+      "url": "https://www.ssf.gov.co",
+      "descripcion": "Inspección, vigilancia y control de las cajas de compensación familiar y del sistema del subsidio familiar en Colombia."
+    }
+  ]
+}

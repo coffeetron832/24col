@@ -1,0 +1,12 @@
+{
+  "id": "block-aerolineas",
+  "titulo": "Aerolíneas",
+  "enlaces": [
+    { "tipo": "sitio", "nombre": "Avianca", "url": "https://www.avianca.com", "descripcion": "Vuelos nacionales e internacionales" },
+    { "tipo": "sitio", "nombre": "LATAM", "url": "https://www.latamairlines.com", "descripcion": "Vuelos nacionales e internacionales" },
+    { "tipo": "sitio", "nombre": "Wingo", "url": "https://www.wingo.com", "descripcion": "Vuelos de bajo costo" },
+    { "tipo": "sitio", "nombre": "Satena", "url": "https://www.satena.com", "descripcion": "Vuelos regionales en Colombia" },
+    { "tipo": "sitio", "nombre": "Copa Airlines", "url": "https://www.copaair.com", "descripcion": "Vuelos internacionales desde Colombia" },
+    { "tipo": "sitio", "nombre": "JetSMART", "url": "https://www.jetsmart.com", "descripcion": "Vuelos de bajo costo" }
+  ]
+}
