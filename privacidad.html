@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" id="theme-color-meta" content="#121212">
+<title>Política de privacidad - 24col</title>
+<meta name="description" content="24col no recopila, almacena ni analiza datos personales de sus usuarios. Conoce cómo manejamos la privacidad en el sitio.">
+<link rel="stylesheet" href="estilos/base.css">
+
+<!-- Importación de Google Fonts para la fuente Archivo -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&display=swap" rel="stylesheet">
+
+<style>
+  /* Variables dinámicas para el color de énfasis y componentes */
+  body.light-theme {
+    --accent-color: #2563eb;
+    --accent-hover: #681da8;
+    --border-color: #dadce0;
+    --bg-hover: #f1f3f4;
+    --text-main: #202124;
+  }
+
+  body.dark-theme {
+    --accent-color: #8ab4f8;
+    --accent-hover: #c58af9;
+    --border-color: #3c4043;
+    --bg-hover: #292a2d;
+    --text-main: #e8eaed;
+  }
+
+  .privacy-highlight {
+    color: var(--accent-color);
+    font-weight: bold;
+  }
+
+  .about-link {
+    color: var(--accent-color) !important;
+    text-decoration: underline;
+    transition: color 0.15s ease;
+  }
+
+  .about-link:hover {
+    color: var(--accent-hover) !important;
+  }
+
+  /* Contenido de la página centrado en vertical */
+  .page-main {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  /* Estilo para el título centrado con Archivo 900 */
+  .privacy-page-title {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 900;
+    font-size: 2rem;
+    color: var(--text-main);
+    text-align: center;
+    margin: 0 0 24px 0;
+    width: 100%;
+  }
+</style>
+
+<script>
+  // Sincronía silenciosa de tema: se ejecuta antes de pintar el body
+  // para evitar parpadeo del tema incorrecto (FOUC).
+  (function () {
+    try {
+      const savedTheme = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = savedTheme || (prefersDark ? "dark" : "light");
+      document.documentElement.dataset.theme = theme;
+
+      // Actualización inmediata del color de barra de estado
+      const metaTheme = document.getElementById("theme-color-meta");
+      if (metaTheme) {
+        metaTheme.setAttribute("content", theme === "light" ? "#f8f9fa" : "#121212");
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body class="dark-theme" style="margin: 0; min-height: 100vh; display: flex; flex-direction: column; justify-content: space-between;">
+
+<div style="max-width: 680px; width: 100%; margin: auto; padding: 24px 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-start; min-height: calc(100vh - 60px);">
+
+  <!-- Barra superior con el botón de retroceso -->
+  <div style="display: flex; justify-content: flex-start; width: 100%; margin-bottom: 20px;">
+    <div class="tooltip-container">
+      <a href="index.html" id="btnBack" class="section-action-btn" aria-label="Volver al inicio">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      </a>
+      <div class="custom-tooltip" role="tooltip">Volver al inicio</div>
+    </div>
+  </div>
+
+  <main class="page-main">
+
+    <!-- Título Centrado con Fuente Archivo Peso 900 -->
+    <h1 class="privacy-page-title">Política de privacidad</h1>
+
+    <!-- Contenedor Principal Centrado -->
+    <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
+
+      <div class="directory-section" style="flex: 1; margin: 0; padding: 0; text-align: left;">
+        <p class="result-snippet" style="font-size: 14px; margin-bottom: 16px; line-height: 1.5;">
+          <strong class="privacy-highlight">24col</strong> no recopila, almacena ni analiza ningún tipo de dato personal de sus visitantes. No utilizamos cookies de rastreo, no implementamos herramientas de analítica (ni propias ni de terceros) y no dependemos de servicios externos que puedan comprometer o compartir tu información de navegación.
+        </p>
+
+        <p class="result-snippet" style="font-size: 14px; margin-bottom: 16px; line-height: 1.5;">
+          El único flujo de datos existente corresponde al procesamiento técnico de red gestionado por nuestro proveedor de infraestructura, un requisito indispensable en cualquier sitio de internet para poder enrutar correctamente las peticiones hasta tu navegador.
+        </p>
+
+        <p class="result-snippet" style="font-size: 14px; margin-bottom: 16px; line-height: 1.5;">
+          Al utilizar nuestro directorio nacional para consultar entidades, tu navegación permanece completamente privada y anónima. No guardamos historiales de búsqueda ni perfiles de usuario.
+        </p>
+
+        <p class="result-snippet" style="font-size: 14px; margin-bottom: 0; line-height: 1.5;">
+          Si en el futuro se incorpora alguna característica que requiera el uso de datos (como un formulario de contacto directo), esta política se actualizará de forma transparente para reflejarlo de inmediato.
+        </p>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Footer integrado dentro del contenedor principal con las proporciones exactas -->
+  <footer style="margin-top: 40px; padding: 20px 0; border-top: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: var(--footer-text);">
+    <div>&copy; 2026 24col - Versión 7.0</div>
+    <div><span>Felices fiestas!</span></div>
+  </footer>
+
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const metaTheme = document.getElementById("theme-color-meta");
+
+    function applyThemeToPage(theme) {
+      document.body.classList.remove("dark-theme", "light-theme");
+      document.body.classList.add(theme === "light" ? "light-theme" : "dark-theme");
+
+      if (metaTheme) {
+        metaTheme.setAttribute("content", theme === "light" ? "#f8f9fa" : "#121212");
+      }
+    }
+
+    const theme = document.documentElement.dataset.theme || "dark";
+    applyThemeToPage(theme);
+
+    // Configuración del botón de retroceso hacia index.html
+    const btnBack = document.getElementById("btnBack");
+    if (btnBack) {
+      btnBack.addEventListener("click", function (e) {
+        e.preventDefault();
+        window.location.href = "index.html";
+      });
+    }
+
+    window.addEventListener("storage", function (e) {
+      if (e.key === "theme" && e.newValue) {
+        document.documentElement.dataset.theme = e.newValue;
+        applyThemeToPage(e.newValue);
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

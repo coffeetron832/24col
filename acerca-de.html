@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" id="theme-color-meta" content="#121212">
+<title>Acerca de - 24col</title>
+<meta name="description" content="24col es el directorio digital de Colombia: trámites por ciudad, entidades nacionales, universidades, aerolíneas y servicios en un solo lugar. Proyecto independiente y sin recopilar datos personales.">
+<link rel="stylesheet" href="estilos/base.css">
+
+<!-- Importación de Google Fonts para la fuente Archivo -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&display=swap" rel="stylesheet">
+
+<style>
+  /* Variables dinámicas para el color de énfasis */
+  body.light-theme {
+    --accent-color: #2563eb;
+    --accent-hover: #681da8;
+    --border-color: #dadce0;
+    --bg-hover: #f1f3f4;
+    --text-main: #202124;
+  }
+
+  body.dark-theme {
+    --accent-color: #8ab4f8;
+    --accent-hover: #c58af9;
+    --border-color: #3c4043;
+    --bg-hover: #292a2d;
+    --text-main: #e8eaed;
+  }
+
+  .about-highlight {
+    color: var(--accent-color);
+    font-weight: bold;
+  }
+
+  .about-link {
+    color: var(--accent-color) !important;
+    text-decoration: underline;
+    transition: color 0.15s ease;
+  }
+
+  .about-link:hover {
+    color: var(--accent-hover) !important;
+  }
+
+  /* Contenido de la página centrado en vertical */
+  .page-main {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  /* Estilo para el título centrado con Archivo 900 */
+  .about-page-title {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 900;
+    font-size: 2rem;
+    color: var(--text-main);
+    text-align: center;
+    margin: 0 0 24px 0;
+    width: 100%;
+  }
+
+  /* Firma con bandera pequeña */
+  .firma {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+
+  .bandera {
+    display: inline-flex;
+    flex-direction: column;
+    width: 26px;
+    height: 17px;
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px var(--border-color);
+    transform-origin: left center;
+    animation: ondear 2.4s ease-in-out infinite;
+  }
+
+  .franja {
+    flex: 1 1 0;
+  }
+
+  .franja-blanca { background: #ffffff; }
+  .franja-roja { background: #dc2626; }
+  .franja-verde { background: #16a34a; }
+
+  /* Ondeo suave: la bandera se inclina y se contrae un poco */
+  @keyframes ondear {
+    0%, 100% {
+      transform: skewY(0deg) scaleY(1);
+    }
+    50% {
+      transform: skewY(-4deg) scaleY(0.94);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bandera {
+      animation: none;
+    }
+  }
+</style>
+
+<script>
+  // Sincronía silenciosa de tema: se ejecuta antes de pintar el body
+  // para evitar parpadeo del tema incorrecto (FOUC).
+  (function () {
+    try {
+      const savedTheme = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = savedTheme || (prefersDark ? "dark" : "light");
+      document.documentElement.dataset.theme = theme;
+
+      // Actualización inmediata del color de barra de estado
+      const metaTheme = document.getElementById("theme-color-meta");
+      if (metaTheme) {
+        metaTheme.setAttribute("content", theme === "light" ? "#f8f9fa" : "#121212");
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body class="dark-theme" style="margin: 0; min-height: 100vh; display: flex; flex-direction: column; justify-content: space-between;">
+
+<div style="max-width: 680px; width: 100%; margin: auto; padding: 24px 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-start; min-height: calc(100vh - 60px);">
+
+  <!-- Barra superior con el botón de retroceso -->
+  <div style="display: flex; justify-content: flex-start; width: 100%; margin-bottom: 20px;">
+    <div class="tooltip-container">
+      <a href="index.html" id="btnBack" class="section-action-btn" aria-label="Volver al inicio">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      </a>
+      <div class="custom-tooltip" role="tooltip">Volver al inicio</div>
+    </div>
+  </div>
+
+  <main class="page-main">
+
+    <!-- Título Centrado con Fuente Archivo Peso 900 -->
+    <h1 class="about-page-title">Acerca de</h1>
+
+    <!-- Contenedor Principal Centrado -->
+    <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
+
+      <div class="directory-section" style="flex: 1; margin: 0; padding: 0; text-align: left;">
+        <p class="result-snippet" style="font-size: 14px; margin-bottom: 16px; line-height: 1.5;">
+          <strong class="about-highlight">24col</strong> nació para resolver algo simple: llegar a la página web oficial correcta cuando necesitas hacer un trámite en Colombia. Entre portales dispersos, enlaces confusos y páginas que cambian sin aviso, es fácil perder tiempo o terminar en un sitio que no es el correcto.
+        </p>
+
+        <p class="result-snippet" style="font-size: 14px; margin-bottom: 16px; line-height: 1.5;">
+          Hoy 24col reúne en un solo lugar los sitios que más necesitas en Colombia: los trámites de cada ciudad, entidades nacionales, universidades, aerolíneas, emisoras y servicios como bancos y comercio. Cada enlace lleva directamente al sitio de la entidad o empresa. Nosotros no tramitamos nada por ti ni guardamos tus datos para hacerlo.
+        </p>
+
+        <p class="result-snippet" style="font-size: 14px; margin-bottom: 0; line-height: 1.5;">
+          Este es un proyecto independiente y autogestionado. No tenemos vínculos oficiales con el Estado ni con las entidades que enlazamos. Tampoco recopilamos datos personales de quienes visitan el sitio. Puedes leer los detalles en nuestra <a href="privacidad.html" class="about-link">política de privacidad</a>.
+        </p>
+
+        <p class="firma">
+          Hecho por el sincelejano: jahp
+          <span class="bandera" role="img" aria-label="Bandera de franjas blanca, roja y verde">
+            <span class="franja franja-blanca"></span>
+            <span class="franja franja-roja"></span>
+            <span class="franja franja-verde"></span>
+          </span>
+        </p>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Footer integrado dentro del contenedor principal con las proporciones exactas -->
+  <footer style="margin-top: 40px; padding: 20px 0; border-top: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: var(--footer-text);">
+    <div>&copy; 2026 24col - Versión 7.0</div>
+    <div><span>Felices fiestas!</span></div>
+  </footer>
+
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const metaTheme = document.getElementById("theme-color-meta");
+
+    function applyThemeToPage(theme) {
+      document.body.classList.remove("dark-theme", "light-theme");
+      document.body.classList.add(theme === "light" ? "light-theme" : "dark-theme");
+
+      if (metaTheme) {
+        metaTheme.setAttribute("content", theme === "light" ? "#f8f9fa" : "#121212");
+      }
+    }
+
+    const theme = document.documentElement.dataset.theme || "dark";
+    applyThemeToPage(theme);
+
+    // Configuración del botón de retroceso
+    const btnBack = document.getElementById("btnBack");
+    if (btnBack) {
+      btnBack.addEventListener("click", function (e) {
+        e.preventDefault();
+        window.location.href = "index.html";
+      });
+    }
+
+    window.addEventListener("storage", function (e) {
+      if (e.key === "theme" && e.newValue) {
+        document.documentElement.dataset.theme = e.newValue;
+        applyThemeToPage(e.newValue);
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
