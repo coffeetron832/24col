@@ -779,3 +779,22 @@
         scroll-snap-type: none;
     }
 }
+
+.home-footer-repo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.home-footer-repo svg {
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.home-footer-repo:hover,
+.home-footer-repo:focus-visible {
+  color: var(--accent-color);
+}
