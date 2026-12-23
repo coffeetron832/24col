@@ -1,0 +1,781 @@
+/* ==========================================================================
+   PORTADA (index.html) — diseño moderno
+   Requiere base.css cargado antes.
+   ========================================================================== */
+
+/* Respeta el atributo hidden en todos los elementos de la portada */
+[hidden] {
+    display: none !important;
+}
+
+.home-main {
+    flex: 1 0 auto;
+    width: 100%;
+    padding-bottom: 24px;
+    box-sizing: border-box;
+}
+
+/* ---- Encabezado del sitio: marca a la izquierda, botones a la derecha ---- */
+.sitio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 18px 20px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+/* Marca: hereda la tipografía de .page-title (base.css) y solo ajusta el tamaño para el encabezado */
+.marca {
+    display: inline-flex;
+    align-items: center;
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 1.5rem;
+    letter-spacing: -0.3px;
+    line-height: 1;
+    text-align: left;
+}
+
+.sitio-nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.sitio-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.92rem;
+}
+
+.sitio-nav a:hover {
+    color: var(--text-main);
+}
+
+.tema-btn {
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background: var(--card-bg);
+    color: var(--text-main);
+    cursor: pointer;
+}
+
+/* ---- Hero ---- */
+.home-hero {
+    text-align: center;
+    max-width: 860px;
+    margin: 8px auto 0;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.hero-titulo {
+    margin: 18px 0 22px;
+    font-weight: 800;
+    font-size: clamp(2rem, 5.5vw, 3.2rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: var(--text-main);
+}
+
+.hero-destacado {
+    color: var(--accent-color);
+}
+
+/* ---- Buscador del hero (única barra de búsqueda) ---- */
+.hero-buscar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 6px 6px 6px 18px;
+    box-sizing: border-box;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    color: var(--text-muted);
+}
+
+.hero-buscar:focus-within {
+    border-color: var(--accent-color);
+}
+
+.hero-buscar input {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 12px 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--text-main);
+}
+
+.hero-buscar-btn {
+    flex-shrink: 0;
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--text-main);
+    color: var(--bg-main);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.hero-buscar-btn:focus-visible {
+    outline: 2px solid var(--accent-hover);
+    outline-offset: 2px;
+}
+
+.dir-contador {
+    display: block;
+    min-height: 1.2em;
+    margin: 10px 0 0 0;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* ---- Luces navideñas colgadas de lado a lado (versión discreta) ---- */
+.luces-navidad {
+    position: relative;
+    width: 100%;
+    height: 56px;
+    margin: 0 0 2px 0;
+}
+
+.luces-cable {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.luces-cable path {
+    fill: none;
+    stroke: var(--text-muted);
+    stroke-width: 1.2;
+    opacity: 0.45;
+    vector-effect: non-scaling-stroke;
+}
+
+/* Solo se anima la opacidad: es más liviano para el navegador */
+.luz {
+    position: absolute;
+    width: 8px;
+    height: 10px;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    transform: translate(-50%, -50%);
+    animation: luz-parpadeo 1.8s ease-in-out infinite;
+    animation-delay: var(--d, 0s);
+}
+
+.luz-rojo {
+    background: #ef4444;
+    box-shadow: 0 0 4px 1px rgba(239, 68, 68, 0.4);
+}
+
+.luz-amarillo {
+    background: #facc15;
+    box-shadow: 0 0 4px 1px rgba(250, 204, 21, 0.4);
+}
+
+.luz-verde {
+    background: #22c55e;
+    box-shadow: 0 0 4px 1px rgba(34, 197, 94, 0.4);
+}
+
+.luz-azul {
+    background: #3b82f6;
+    box-shadow: 0 0 4px 1px rgba(59, 130, 246, 0.4);
+}
+
+@keyframes luz-parpadeo {
+    0%, 100% {
+        opacity: 0.8;
+    }
+    50% {
+        opacity: 0.4;
+    }
+}
+
+/* ==========================================================================
+   SECCIONES DE LA PORTADA
+   ========================================================================== */
+
+.home-directorio {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.seccion-cabecera {
+    margin: 44px 0 16px;
+}
+
+.seccion-titulo {
+    margin: 0;
+    font-weight: 800;
+    font-size: 1.35rem;
+    color: var(--text-main);
+}
+
+.dir-vacio,
+.dir-vacio-texto {
+    margin: 0 0 16px 0;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* ==========================================================================
+   CATEGORÍAS EN BOTONES
+   ========================================================================== */
+
+.cat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.cat-btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 18px 20px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    color: var(--text-main);
+    font: inherit;
+    font-size: 0.98rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+/* Mientras cargan los datos, el botón se ve apagado */
+.cat-btn:disabled {
+    opacity: 0.6;
+    cursor: progress;
+}
+
+.cat-btn svg {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.cat-btn:hover {
+    border-color: var(--accent-color);
+}
+
+.cat-btn:focus-visible {
+    outline: 2px solid var(--accent-hover);
+    outline-offset: 2px;
+}
+
+.cat-btn-activo {
+    border-color: var(--accent-color);
+    background: var(--bg-hover);
+}
+
+/* ---- Paneles con los enlaces de cada categoría (justo debajo de los botones) ---- */
+.cat-panel {
+    margin-top: 12px;
+    scroll-margin-top: 24px;
+}
+
+/* Apertura: el panel aparece con un desvanecido y un leve desplazamiento */
+.cat-panel:not([hidden]) {
+    animation: panel-abrir 0.3s ease-out both;
+}
+
+@keyframes panel-abrir {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* Ciudades: varias tarjetas en cuadrícula */
+.cat-panel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 32px 28px;
+}
+
+/* Una sola sección: dos columnas desde tablet, una en teléfono */
+.cat-panel-lista .dept-links-list {
+    display: block;
+    columns: 1;
+}
+
+@media (min-width: 600px) {
+    .cat-panel-lista .dept-links-list {
+        columns: 2;
+        column-gap: 32px;
+        column-fill: balance;
+    }
+}
+
+.cat-panel-lista .dept-link-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* Barra superior del panel con el botón de cerrar */
+.panel-cabecera {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* El margen superior va en el botón: si está oculto, no deja espacio vacío */
+.panel-cerrar {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 28px 0 12px;
+    padding: 8px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: var(--card-bg);
+    color: var(--text-main);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.panel-cerrar:hover {
+    border-color: var(--accent-color);
+}
+
+.panel-cerrar svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* ---- Tarjetas de categoría: sin recuadro, solo contenido ---- */
+/* max-width: none anula el límite de 380px de base.css */
+.dir-seccion,
+.dept-category-block {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    scroll-margin-top: 24px;
+}
+
+.dir-cabecera {
+    margin-bottom: 10px;
+}
+
+.dir-cabecera .dept-category-title {
+    margin: 0;
+    font-weight: 800;
+    font-size: 1.02rem;
+    color: var(--text-main);
+}
+
+/* Foto de la ciudad: siempre visible en su sección */
+.dir-foto {
+    margin: 0 0 12px 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--bg-hover);
+}
+
+.dir-foto img {
+    display: block;
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    opacity: 0.92;
+}
+
+.dir-foto figcaption {
+    margin-top: 4px;
+    font-size: 0.66rem;
+    line-height: 1.3;
+    color: var(--text-muted);
+    text-align: right;
+}
+
+/* ---- Enlaces dentro de cada sección: sin separadores ---- */
+.dept-links-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.dept-link-item {
+    padding: 6px 0;
+}
+
+.dept-link-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dept-link-anchor {
+    flex: 1 1 auto;
+    min-width: 0;
+    color: var(--text-main);
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+.dept-link-anchor:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+.link-favicon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    border-radius: 3px;
+}
+
+.dept-link-desc {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.8rem;
+    line-height: 1.35;
+    color: var(--text-muted);
+}
+
+/* ==========================================================================
+   SITIOS DESTACADOS (carrusel)
+   ========================================================================== */
+
+.carrusel {
+    position: relative;
+}
+
+.destacados-grid {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 4px 2px 8px;
+}
+
+.destacados-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.destacado {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 0 0 calc((100% - 42px) / 4);
+    min-width: 0;
+    padding: 16px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    color: var(--text-main);
+    text-decoration: none;
+    scroll-snap-align: start;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.destacado:hover {
+    border-color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+.destacado-titulo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Favicons más grandes en sitios destacados */
+.destacado-titulo .link-favicon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+}
+
+.destacado-nombre {
+    font-weight: 800;
+}
+
+.destacado-desc {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.carrusel-flecha {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background: var(--card-bg);
+    color: var(--text-main);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+}
+
+.carrusel-flecha svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.carrusel-flecha:hover {
+    border-color: var(--accent-color);
+}
+
+/* Cuando ya no hay más sitios en esa dirección */
+.carrusel-flecha:disabled {
+    opacity: 0.35;
+    cursor: default;
+    box-shadow: none;
+}
+
+.carrusel-flecha:disabled:hover {
+    border-color: var(--border-color);
+}
+
+.carrusel-ant {
+    left: -12px;
+}
+
+.carrusel-sig {
+    right: -12px;
+}
+
+/* ==========================================================================
+   FOCO VISIBLE (navegación con teclado)
+   ========================================================================== */
+
+.marca:focus-visible,
+.sitio-nav a:focus-visible,
+.tema-btn:focus-visible,
+.destacado:focus-visible,
+.dept-link-anchor:focus-visible,
+.panel-cerrar:focus-visible,
+.home-footer a:focus-visible {
+    outline: 2px solid var(--accent-hover);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+
+.home-footer {
+    width: 100%;
+    max-width: 1120px;
+    margin: 56px auto 0;
+    padding: 24px 20px 32px;
+    box-sizing: border-box;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--footer-text);
+}
+
+.home-footer a {
+    color: var(--footer-text);
+    text-decoration: none;
+}
+
+.home-footer a:hover {
+    color: var(--text-main);
+    text-decoration: underline;
+}
+
+.home-footer-legal {
+    margin: 12px 0 0 0;
+}
+
+/* ==========================================================================
+   TABLET Y TELÉFONO
+   ========================================================================== */
+
+@media (max-width: 900px) {
+    .cat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .destacado {
+        flex-basis: calc((100% - 28px) / 3);
+    }
+}
+
+@media (max-width: 700px) {
+    .dir-seccion {
+        scroll-margin-top: 16px;
+    }
+}
+
+@media (max-width: 560px) {
+    .sitio-header {
+        padding: 14px 16px;
+    }
+
+    /* Encabezado más compacto: los enlaces siguen con área de toque suficiente */
+    .sitio-nav {
+        gap: 12px;
+    }
+
+    .sitio-nav a {
+        font-size: 0.86rem;
+    }
+
+    .home-hero,
+    .home-directorio {
+        padding: 0 16px;
+    }
+
+    .hero-buscar {
+        padding: 4px 4px 4px 14px;
+    }
+
+    .hero-buscar-btn {
+        padding: 10px 16px;
+    }
+
+    /* Botones de categoría: icono arriba y texto debajo para que no se corte */
+    .cat-btn {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        min-height: 104px;
+        padding: 14px;
+        font-size: 0.92rem;
+        line-height: 1.25;
+    }
+
+    .cat-btn span {
+        overflow-wrap: anywhere;
+    }
+
+    .cat-btn svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .cat-panel-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* Filas de enlaces más altas para tocarlas con el dedo */
+    .dept-link-item {
+        padding: 8px 0;
+    }
+
+    .dept-link-row {
+        min-height: 36px;
+    }
+
+    .dept-link-desc {
+        font-size: 0.85rem;
+    }
+
+    .destacado {
+        flex-basis: calc((100% - 14px) / 2);
+    }
+
+    .destacado-titulo .link-favicon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .carrusel-ant {
+        left: -4px;
+    }
+
+    .carrusel-sig {
+        right: -4px;
+    }
+
+    .home-footer {
+        padding: 20px 16px 28px;
+    }
+}
+
+/* ==========================================================================
+   MOVIMIENTO REDUCIDO (quien lo pide en su sistema)
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .luz,
+    .cat-panel:not([hidden]) {
+        animation: none;
+    }
+
+    .cat-btn,
+    .destacado,
+    .carrusel-flecha,
+    .tema-btn,
+    .dept-link-anchor {
+        transition: none;
+    }
+
+    .destacado:hover {
+        transform: none;
+    }
+
+    .destacados-grid {
+        scroll-snap-type: none;
+    }
+}
